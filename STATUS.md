@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Emacs 3d depth buffer theme directory — theme/asset registry component for SigmaOS.
+- **Description:** Emacs 3D depth buffer theme directory
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emacs-3d-depth-buffer-theme-directory` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
