@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-depth-buffer-theme-directory Component Wiki
 
-Emacs 3D depth buffer theme directory
+Emacs 3D depth buffer theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
