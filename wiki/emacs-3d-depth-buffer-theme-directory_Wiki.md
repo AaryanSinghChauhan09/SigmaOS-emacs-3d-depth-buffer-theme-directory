@@ -4,7 +4,7 @@ Emacs 3D depth buffer theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-depth-buffer-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
